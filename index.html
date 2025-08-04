@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name=" viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Planetarium Galaxy</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Comic Sans MS', cursive;
+      color: #f0f0ff;
+      text-align: center;
+      background: linear-gradient(to bottom, #1a1a40, #4d0066);
+
+    }
+
+    header {
+      padding: 40px 20px;
+      font-size: 2em;
+      animation: pulse 3s infinite;
+    }
+
+    @keyframes pulse {
+      0% { color: #fff; }
+      50% { color: #ffccff; }
+      100% { color: #fff; }
+   }
+
+.container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 40px;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 30px;
+    }
+
+    .planet {
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 20px;
+      border-radius: 15px;
+      transition: transform 0.3s;
+    }
+
+    .planet:hover {
+      transform: scale(1.1);
+    }
+
+    .planet img {
+      width: 120px;
+      height: 120px;
+    border-radius: 50%;
+      margin-bottom: 15px;
+    }
+
+
+    @media (max-width: 600px) {
+      .container {
+      grid-template-columns: 1fr;
+      }
+
+header {
+        font-size: 1.5em;
+}
+
+      .planet img {
+        width: 80px;
+        height: 80px;}
+}
+  </style>
+</head>
+<body>
+  <header>
+  🌌 Welcome to Planetarium Galaxy 🌌<br>
+
+    Your one-stop shop for magical planets!
+  </header>
+
+ <div class="container">
+    <div class="planet">
+<img src= "https://pngimg.com/d/earth_PNG32.png"alt ="Earth">
+      <h3>Earth Classic</h3>
+
+      <p>Reliable, balanced, and rich in memes.</p>
+    </div>
+
+
+    <div class="planet">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/e/e1/FullMoon2010.jpg" alt="Moon">
+      <h3>Lunar Vibe</h3>
+    <p>Perfect for quiet nights and mysterious vibes.</p>
+    </div>
+
+
+    <div class="planet">
+      <img src="https://static.wixstatic.com/media/237f4a_90d56a5d86064452a2f220a922345568~mv2.jpg/v1/fill/w_929,h_904,al_c,q_85/237f4a_90d56a5d86064452a2f220a922345568~mv2.jpg" alt="Mercury">
+      <h3>Mercury Lite</h3>
+      <p>Fastest orbit. Great for speed fans.</p>
+    </div>
+
+
+    <div class="planet">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/0/02/OSIRIS_Mars_true_color.jpg" alt="Mars">
+      <h3>Martian Dream</h3>
+      <p>Red, rugged, and ready for exploration.</p></div>
+
+
+  </div>
+
+ 
+</body>
+</html>
